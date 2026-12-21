@@ -10,7 +10,7 @@ To write a Python program to check whether a given number is even or odd using i
 
 ## Program
 ```python
-number = int(input())
+number = int(input("Enter a number: "))
 if number % 2 == 0:
     print("EVEN")
 else:
@@ -19,6 +19,7 @@ else:
 
 ## Output
 ```
+Enter a number: 7
 ODD
 ```
 
